@@ -1,0 +1,15 @@
+C:\Users\manha.cetafest\Desktop\Revisao2026\Revisao2026\TesteAtividade\TesteDaRevisão\TesteDaRevisão\bin\Debug\net9.0\TesteDaRevisão.exe
+C:\Users\manha.cetafest\Desktop\Revisao2026\Revisao2026\TesteAtividade\TesteDaRevisão\TesteDaRevisão\bin\Debug\net9.0\TesteDaRevisão.deps.json
+C:\Users\manha.cetafest\Desktop\Revisao2026\Revisao2026\TesteAtividade\TesteDaRevisão\TesteDaRevisão\bin\Debug\net9.0\TesteDaRevisão.runtimeconfig.json
+C:\Users\manha.cetafest\Desktop\Revisao2026\Revisao2026\TesteAtividade\TesteDaRevisão\TesteDaRevisão\bin\Debug\net9.0\TesteDaRevisão.dll
+C:\Users\manha.cetafest\Desktop\Revisao2026\Revisao2026\TesteAtividade\TesteDaRevisão\TesteDaRevisão\bin\Debug\net9.0\TesteDaRevisão.pdb
+C:\Users\manha.cetafest\Desktop\Revisao2026\Revisao2026\TesteAtividade\TesteDaRevisão\TesteDaRevisão\obj\Debug\net9.0\TesteDaRevisão.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\manha.cetafest\Desktop\Revisao2026\Revisao2026\TesteAtividade\TesteDaRevisão\TesteDaRevisão\obj\Debug\net9.0\TesteDaRevisão.AssemblyInfoInputs.cache
+C:\Users\manha.cetafest\Desktop\Revisao2026\Revisao2026\TesteAtividade\TesteDaRevisão\TesteDaRevisão\obj\Debug\net9.0\TesteDaRevisão.AssemblyInfo.cs
+C:\Users\manha.cetafest\Desktop\Revisao2026\Revisao2026\TesteAtividade\TesteDaRevisão\TesteDaRevisão\obj\Debug\net9.0\TesteDaRevisão.csproj.CoreCompileInputs.cache
+C:\Users\manha.cetafest\Desktop\Revisao2026\Revisao2026\TesteAtividade\TesteDaRevisão\TesteDaRevisão\obj\Debug\net9.0\TesteDaRevisão.sourcelink.json
+C:\Users\manha.cetafest\Desktop\Revisao2026\Revisao2026\TesteAtividade\TesteDaRevisão\TesteDaRevisão\obj\Debug\net9.0\TesteDaRevisão.dll
+C:\Users\manha.cetafest\Desktop\Revisao2026\Revisao2026\TesteAtividade\TesteDaRevisão\TesteDaRevisão\obj\Debug\net9.0\refint\TesteDaRevisão.dll
+C:\Users\manha.cetafest\Desktop\Revisao2026\Revisao2026\TesteAtividade\TesteDaRevisão\TesteDaRevisão\obj\Debug\net9.0\TesteDaRevisão.pdb
+C:\Users\manha.cetafest\Desktop\Revisao2026\Revisao2026\TesteAtividade\TesteDaRevisão\TesteDaRevisão\obj\Debug\net9.0\TesteDaRevisão.genruntimeconfig.cache
+C:\Users\manha.cetafest\Desktop\Revisao2026\Revisao2026\TesteAtividade\TesteDaRevisão\TesteDaRevisão\obj\Debug\net9.0\ref\TesteDaRevisão.dll
